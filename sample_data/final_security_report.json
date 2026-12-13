@@ -16,17 +16,25 @@
   },
   "alert_summary": {
     "total_consolidated_alerts": 7,
-    "HIGH": 0,
-    "MEDIUM": 7,
-    "LOW": 0,
-    "UNKNOWN": 0
+    "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 7,
+      "LOW": 0,
+      "UNKNOWN": 0
+    }
   },
   "baseline_comparison": {
-    "process_added": 0,
-    "process_removed": 0,
-    "service_added": 0,
-    "service_removed": 0,
-    "startup_added": 0,
-    "startup_removed": 0
+    "process_comparison": {
+      "added": [],
+      "removed": []
+    },
+    "service_comparison": {
+      "added": [],
+      "removed": []
+    },
+    "startup_comparison": {
+      "added": [],
+      "removed": []
+    }
   }
 }

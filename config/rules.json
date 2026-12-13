@@ -1,0 +1,48 @@
+{
+    "suspicious_parent_child": [
+        {
+            "parent": "winword.exe",
+            "child": "powershell.exe",
+            "severity": "HIGH",
+            "description": "Microsoft Word launching PowerShell"
+        },
+        {
+            "parent": "excel.exe",
+            "child": "cmd.exe",
+            "severity": "HIGH",
+            "description": "Microsoft Excel launching Command Prompt"
+        },
+        {
+            "parent": "outlook.exe",
+            "child": "powershell.exe",
+            "severity": "HIGH",
+            "description": "Microsoft Outlook launching PowerShell"
+        },
+        {
+            "parent": "wscript.exe",
+            "child": "powershell.exe",
+            "severity": "MEDIUM",
+            "description": "Windows Script Host launching PowerShell"
+        },
+        {
+            "parent": "mshta.exe",
+            "child": "powershell.exe",
+            "severity": "HIGH",
+            "description": "HTML Application Host launching PowerShell"
+        },
+        {
+            "parent": "powershell.exe",
+            "child": "rundll32.exe",
+            "severity": "MEDIUM",
+            "description": "PowerShell launching Rundll32"
+        }
+    ],
+    "unauthorized_process_rules": {
+        "blocked_process_names": [],
+        "suspicious_path_keywords": [
+            "\\AppData\\Local\\Temp\\",
+            "\\AppData\\Roaming\\",
+            "\\Users\\Public\\"
+        ]
+    }
+}
