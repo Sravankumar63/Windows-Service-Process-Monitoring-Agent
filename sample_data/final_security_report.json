@@ -22,6 +22,11 @@
     "UNKNOWN": 0
   },
   "baseline_comparison": {
-    "status": "Comparison completed; no process, service, or startup additions or removals were recorded."
+    "process_added": 0,
+    "process_removed": 0,
+    "service_added": 0,
+    "service_removed": 0,
+    "startup_added": 0,
+    "startup_removed": 0
   }
 }
